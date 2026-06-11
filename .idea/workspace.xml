@@ -4,45 +4,78 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="94cac88a-38bc-4906-aebd-542b5901f69d" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/dbnavigator.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dbnavigator.xml" afterDir="false" />
+    <list default="true" id="94cac88a-38bc-4906-aebd-542b5901f69d" name="Changes" comment="test">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps/@radix-ui_react-toast.js" beforeDir="false" afterPath="$PROJECT_DIR$/node_modules/.vite/deps/@radix-ui_react-toast.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps/@radix-ui_react-toast.js.map" beforeDir="false" afterPath="$PROJECT_DIR$/node_modules/.vite/deps/@radix-ui_react-toast.js.map" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps/@radix-ui_react-tooltip.js" beforeDir="false" afterPath="$PROJECT_DIR$/node_modules/.vite/deps/@radix-ui_react-tooltip.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps/@radix-ui_react-tooltip.js.map" beforeDir="false" afterPath="$PROJECT_DIR$/node_modules/.vite/deps/@radix-ui_react-tooltip.js.map" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps/_metadata.json" beforeDir="false" afterPath="$PROJECT_DIR$/node_modules/.vite/deps/_metadata.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps/chunk-6KZT56W5.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps/chunk-6KZT56W5.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/@radix-ui_react-slot.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/@radix-ui_react-slot.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/@radix-ui_react-toast.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/@radix-ui_react-toast.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/@radix-ui_react-tooltip.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/@radix-ui_react-tooltip.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/@tanstack_react-query.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/@tanstack_react-query.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/chunk-3TFVT2CW.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/chunk-3TFVT2CW.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/chunk-4MBMRILA.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/chunk-4MBMRILA.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/chunk-6LRRM7M2.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/chunk-6LRRM7M2.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/chunk-G56GK4RB.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/chunk-G56GK4RB.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/chunk-R6S4VRB5.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/chunk-R6S4VRB5.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/chunk-S77I6LSE.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/chunk-S77I6LSE.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/chunk-U7P2NEEE.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/chunk-U7P2NEEE.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/class-variance-authority.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/class-variance-authority.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/clsx.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/clsx.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/framer-motion.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/framer-motion.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/lucide-react.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/lucide-react.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/next-themes.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/next-themes.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/package.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/react-dom_client.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/react-dom_client.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/react-router-dom.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/react-router-dom.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/react.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/react.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/react_jsx-dev-runtime.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/react_jsx-dev-runtime.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/react_jsx-runtime.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/react_jsx-runtime.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/sonner.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/sonner.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/tailwind-merge.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.vite/deps_temp_d007f125/tailwind-merge.js.map" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/public/favicon.ico" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/public/index.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/public/logo192.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/public/logo512.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/public/manifest.json" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/public/robots.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scegli-te-stessa/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scegli-te-stessa/README.md" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scegli-te-stessa/eslint.config.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scegli-te-stessa/index.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scegli-te-stessa/package-lock.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scegli-te-stessa/package.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scegli-te-stessa/public/favicon.svg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scegli-te-stessa/public/icons.svg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scegli-te-stessa/src/App.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scegli-te-stessa/src/App.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scegli-te-stessa/src/assets/hero.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scegli-te-stessa/src/assets/react.svg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scegli-te-stessa/src/assets/vite.svg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scegli-te-stessa/src/index.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scegli-te-stessa/src/main.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scegli-te-stessa/tsconfig.app.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scegli-te-stessa/tsconfig.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scegli-te-stessa/tsconfig.node.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/scegli-te-stessa/vite.config.ts" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/src/App.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/App.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/App.test.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/CourseSection.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/CourseSection.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/FinalCTA.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/FinalCTA.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/HeroSection.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/HeroSection.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/IndependenceCodeSection.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/IndependenceCodeSection.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/MethodSection.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/MethodSection.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/ProgramSection.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/ProgramSection.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/TestimonialsSection.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/TestimonialsSection.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/VideoSection.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/VideoSection.tsx" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/index.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/index.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/logo.svg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/reportWebVitals.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/setupTests.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/Index.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/pages/Index.tsx" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -108,11 +141,16 @@
       <option name="presentableId" value="Default" />
       <updated>1779546218892</updated>
       <workItem from="1779546219958" duration="2741000" />
-      <workItem from="1780061460714" duration="3483000" />
+      <workItem from="1780061460714" duration="5971000" />
+      <workItem from="1781189487766" duration="3011000" />
     </task>
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="test" />
+    <option name="LAST_COMMIT_MESSAGE" value="test" />
   </component>
 </project>

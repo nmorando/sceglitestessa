@@ -1,5 +1,4 @@
 import { motion } from "framer-motion";
-import { PlayCircle } from "lucide-react";
 
 const VideoSection = () => {
   return (
@@ -28,15 +27,16 @@ const VideoSection = () => {
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 0.8 }}
-          className="relative aspect-video w-full overflow-hidden rounded-sm border border-border bg-secondary/40 group cursor-pointer"
+          className="relative aspect-video w-full overflow-hidden rounded-sm border border-border bg-secondary/40"
         >
-          {/* TODO: sostituire con <video src="..." controls /> oppure <iframe> YouTube/Vimeo */}
-          <div className="absolute inset-0 flex flex-col items-center justify-center gap-4 bg-gradient-to-br from-secondary/60 to-accent/30 transition-opacity group-hover:opacity-90">
-            <PlayCircle className="w-20 h-20 text-primary" strokeWidth={1} />
-            <p className="font-body text-sm tracking-widest uppercase text-foreground/70">
-              Video di presentazione
-            </p>
-          </div>
+          <iframe
+            className="h-full w-full"
+            src="https://www.youtube-nocookie.com/embed/7PErEQ3uD4g"
+            title="Video di presentazione"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerPolicy="strict-origin-when-cross-origin"
+            allowFullScreen
+          />
         </motion.div>
       </div>
     </section>

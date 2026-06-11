@@ -28,7 +28,9 @@ const FinalCTA = () => {
               className="px-10 py-6 font-body tracking-widest uppercase text-xs rounded-none border-2 border-primary-foreground bg-primary-foreground text-primary hover:bg-primary-foreground hover:text-primary"
               asChild
             >
-              <a href="#course">Inizia il tuo percorso</a>
+              <a href="https://tally.so/r/WOq5ER" target="_blank" rel="noreferrer">
+                SCOPRI DA DOVE INIZIARE
+              </a>
             </Button>
           </div>
         </motion.div>

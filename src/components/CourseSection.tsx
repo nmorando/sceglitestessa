@@ -49,7 +49,7 @@ const CourseSection = () => {
 
         <Button variant="sage" size="lg" className="px-12 py-6" asChild>
           <a href="https://tally.so/r/LZk0Al" target="_blank" rel="noreferrer">
-            Accedi al programma
+            VOGLIO INIZIARE QUESTO PERCORSO
           </a>
         </Button>
       </div>

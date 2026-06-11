@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { Button } from "@/components/ui/button";
 
 const pillars = [
   { n: "01", title: "Sicurezza", desc: "Delimita i tuoi confini personali senza più paura." },
@@ -48,6 +49,20 @@ const IndependenceCodeSection = () => {
             </motion.div>
           ))}
         </div>
+
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6, delay: 0.2 }}
+          className="mt-12 text-center"
+        >
+          <Button variant="hero" size="lg" className="px-10 py-6" asChild>
+            <a href="https://tally.so/r/WOq5ER" target="_blank" rel="noreferrer">
+              NON SAI ANCORA SE FA PER TE? INIZIA DA QUI
+            </a>
+          </Button>
+        </motion.div>
       </div>
     </section>
   );

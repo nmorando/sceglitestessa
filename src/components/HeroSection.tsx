@@ -25,8 +25,8 @@ const HeroSection = () => {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 pt-4">
             <Button variant="hero" size="lg" className="px-10 py-6" asChild>
-              <a href="https://tally.so/r/LZk0Al" target="_blank" rel="noreferrer">
-                Ricomincia da te
+              <a href="#program">
+                SCOPRI IL PERCORSO PER TE
               </a>
             </Button>
           </div>
