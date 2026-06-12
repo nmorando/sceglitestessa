@@ -114,20 +114,17 @@ const MethodSection = () => {
 
       <div className="section-padding bg-secondary/65">
         <div className="mx-auto max-w-6xl">
-          <motion.div
-            initial={{ opacity: 0, y: 24 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.65 }}
-            className="mb-14"
-          >
-            <p className="mb-5 font-body text-xs uppercase tracking-[0.35em] text-primary">
-              Leggi la trascrizione completa
-            </p>
-            <h2 className="heading-lg max-w-3xl text-foreground">
-              Ecco cosa rende diverso il mio Metodo
-            </h2>
-          </motion.div>
+        <motion.div
+          initial={{ opacity: 0, y: 24 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.65 }}
+          className="mb-14"
+        >
+          <h2 className="heading-lg max-w-3xl text-foreground">
+            Ecco cosa rende diverso il mio Metodo
+          </h2>
+        </motion.div>
 
           <div className="grid grid-cols-1 gap-12 md:grid-cols-3 md:gap-10">
             {steps.map((step, index) => (

@@ -14,7 +14,7 @@ const StoryCTASection = () => {
         >
           <Button variant="hero" size="lg" className="px-10 py-6 text-center" asChild>
             <a href="https://tally.so/r/LZk0Al" target="_blank" rel="noreferrer">
-              SI MI RICONOSCO IN QUESTO VIAGGIO - VOGLIO SAPERNE DI PIÙ
+              VOGLIO SAPERNE DI PIÙ
             </a>
           </Button>
         </motion.div>
