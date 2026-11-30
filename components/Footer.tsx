@@ -1,6 +1,7 @@
 "use client";
 
 import { Instagram, Send, MessageCircle, Mail } from "lucide-react";
+import { TITOLARE } from "@/lib/titolare";
 
 const socials = [
   { icon: Instagram, href: "https://instagram.com/", label: "Instagram" },
@@ -38,6 +39,16 @@ const Footer = () => {
         <p className="font-body text-xs text-primary-foreground/60">
           © {new Date().getFullYear()} Tutti i diritti riservati
         </p>
+      </div>
+      <div className="max-w-7xl mx-auto mt-10 pt-6 border-t border-primary-foreground/15 flex flex-col md:flex-row justify-between items-center gap-4 font-body text-xs text-primary-foreground/70">
+        <p className="text-center md:text-left">
+          {TITOLARE.nome} · P.IVA {TITOLARE.partitaIva}
+        </p>
+        <nav className="flex flex-wrap justify-center gap-x-5 gap-y-2">
+          <a href="/privacy" className="hover:text-primary-foreground">Privacy policy</a>
+          <a href="/cookie" className="hover:text-primary-foreground">Cookie policy</a>
+          <a href="/intelligenza-artificiale" className="hover:text-primary-foreground">Uso dell&apos;intelligenza artificiale</a>
+        </nav>
       </div>
     </footer>
   );

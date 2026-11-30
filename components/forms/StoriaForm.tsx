@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { createClient } from "@/lib/supabase/client";
-import { Campo, Testo, Trappola, Errore, NotaPrivacy } from "./campi";
+import { Campo, Testo, Trappola, Errore, NotaPrivacy, ConsensoDatiPersonali } from "./campi";
 import { useUtente } from "./useUtente";
 
 export default function StoriaForm() {
@@ -67,6 +67,7 @@ export default function StoriaForm() {
         key={"e" + email}
         placeholder="La tua email..."
       />
+      <ConsensoDatiPersonali />
       <NotaPrivacy />
       <Errore testo={errore} />
       <Button type="submit" size="lg" disabled={invio} className="w-full md:w-auto">

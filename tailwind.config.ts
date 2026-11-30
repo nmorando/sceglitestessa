@@ -14,8 +14,8 @@ export default {
     },
     extend: {
       fontFamily: {
-        heading: ['Cormorant Garamond', 'serif'],
-        body: ['Nunito Sans', 'sans-serif'],
+        heading: ['var(--font-cormorant)', 'Cormorant Garamond', 'serif'],
+        body: ['var(--font-nunito)', 'Nunito Sans', 'sans-serif'],
       },
       colors: {
         border: "hsl(var(--border))",

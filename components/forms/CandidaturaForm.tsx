@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { createClient } from "@/lib/supabase/client";
-import { Campo, Testo, Scelta, Trappola, Errore, NotaPrivacy } from "./campi";
+import { Campo, Testo, Scelta, Trappola, Errore, NotaPrivacy, ConsensoDatiPersonali } from "./campi";
 import { useUtente } from "./useUtente";
 
 const DOMANDE = [
@@ -75,7 +75,7 @@ export default function CandidaturaForm() {
       <Campo etichetta="Email" name="email" type="email" required defaultValue={email} key={"e" + email} placeholder="Il tuo indirizzo email" />
       <div className="grid md:grid-cols-[2fr_1fr] gap-5">
         <Campo etichetta="Telefono" name="telefono" type="tel" required placeholder="+39 ..." />
-        <Campo etichetta="Età" name="eta" type="number" min={16} max={99} required placeholder="La tua età" />
+        <Campo etichetta="Età" name="eta" type="number" min={18} max={99} required placeholder="La tua età" />
       </div>
       {DOMANDE.map((d) => (
         <Testo key={d.chiave} etichetta={d.domanda} name={d.chiave} required placeholder={d.placeholder} />
@@ -90,6 +90,7 @@ export default function CandidaturaForm() {
           { valore: "Ho ancora dei dubbi, ma voglio parlarne.", etichetta: "Ho ancora dei dubbi, ma voglio parlarne." },
         ]}
       />
+      <ConsensoDatiPersonali />
       <NotaPrivacy />
       <Errore testo={errore} />
       <Button type="submit" size="lg" disabled={invio} className="w-full md:w-auto">

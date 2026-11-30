@@ -106,8 +106,33 @@ export function Errore({ testo }: { testo: string | null }) {
 export function NotaPrivacy() {
   return (
     <p className="font-body text-xs text-muted-foreground">
-      Inviando il modulo accetti che i tuoi dati vengano usati solo per risponderti. Puoi chiederne la
-      cancellazione in qualsiasi momento.
+      I tuoi dati vengono trattati come descritto nella{" "}
+      <a href="/privacy" target="_blank" className="underline hover:text-primary">
+        privacy policy
+      </a>
+      . Leggo personalmente ogni messaggio; posso farmi aiutare da strumenti di intelligenza artificiale per
+      organizzarli, ma ogni decisione la prendo io (
+      <a href="/intelligenza-artificiale" target="_blank" className="underline hover:text-primary">
+        dettagli
+      </a>
+      ).
     </p>
+  );
+}
+
+/** Consenso esplicito: le risposte possono riguardare salute e vita privata (art. 9 GDPR). */
+export function ConsensoDatiPersonali() {
+  return (
+    <label className="flex items-start gap-3 font-body text-sm text-muted-foreground">
+      <input type="checkbox" name="consenso_dati" required className="mt-1 accent-[hsl(var(--primary))]" />
+      <span>
+        Ho letto la{" "}
+        <a href="/privacy" target="_blank" className="underline hover:text-primary">
+          privacy policy
+        </a>{" "}
+        e acconsento al trattamento di quello che racconto, anche se riguarda la mia salute o la mia vita
+        privata, al solo scopo di essere letta e ricontattata.<span className="text-primary"> *</span>
+      </span>
+    </label>
   );
 }

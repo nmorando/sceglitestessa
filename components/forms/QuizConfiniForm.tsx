@@ -4,7 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { createClient } from "@/lib/supabase/client";
-import { Campo, Scelta, Trappola, Errore } from "./campi";
+import { Campo, Scelta, Trappola, Errore, NotaPrivacy } from "./campi";
 import { useUtente } from "./useUtente";
 
 const DOMANDE = [
@@ -148,11 +148,13 @@ export default function QuizConfiniForm() {
         />
       ))}
       <label className="flex items-start gap-3 font-body text-sm text-muted-foreground">
-        <input type="checkbox" name="consenso" required className="mt-1 accent-[hsl(var(--primary))]" />
+        <input type="checkbox" name="consenso" className="mt-1 accent-[hsl(var(--primary))]" />
         <span>
-          Acconsento a ricevere via email la guida e comunicazioni utili sui percorsi.<span className="text-primary"> *</span>
+          Acconsento a ricevere via email la guida e comunicazioni utili sui percorsi (puoi disiscriverti in
+          qualsiasi momento).
         </span>
       </label>
+      <NotaPrivacy />
       <Errore testo={errore} />
       <Button type="submit" size="lg" disabled={invio} className="w-full md:w-auto">
         {invio ? "Calcolo in corso..." : "Scopri il tuo profilo"}
