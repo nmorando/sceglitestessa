@@ -11,7 +11,6 @@ import ProgramSection from "@/components/ProgramSection";
 import TestimonialsSection from "@/components/TestimonialsSection";
 import CourseSection from "@/components/CourseSection";
 import FAQSection from "@/components/FAQSection";
-import ContactSection from "@/components/ContactSection";
 import FinalCTA from "@/components/FinalCTA";
 import Footer from "@/components/Footer";
 
@@ -31,7 +30,6 @@ const Index = () => {
       <TestimonialsSection />
       <CourseSection />
       <FAQSection />
-      <ContactSection />
       <FinalCTA />
       <Footer />
     </div>

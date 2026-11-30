@@ -7,7 +7,6 @@ const navLinks = [
   { label: "Il Mio Metodo", href: "#codice" },
   { label: "Percorsi", href: "#program" },
   { label: "Testimonianze di Donne Intere", href: "#testimonials" },
-  { label: "Contatti", href: "#contatti" },
 ];
 
 const Navbar = () => {
