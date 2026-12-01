@@ -1,0 +1,6 @@
+{
+  "redirects": [
+    { "source": "/quiz", "destination": "https://quiz.alicepanero.com/quiz", "permanent": false },
+    { "source": "/quiz/:percorso*", "destination": "https://quiz.alicepanero.com/quiz/:percorso*", "permanent": false }
+  ]
+}
